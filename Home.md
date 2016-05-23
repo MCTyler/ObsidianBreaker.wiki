@@ -1,4 +1,4 @@
-# Welcome to the ObsidianBreaker wiki, A Plugin Created by oggehej!
+# Welcome to the ObsidianBreaker wiki,   A Plugin Created by oggehej!
 
 ![](http://dev.bukkit.org/media/images/83/926/2015-06-12_21.32.36.png)
 
@@ -36,5 +36,5 @@ Anything else
 If there's anything wrong, anything missing or another thing that didn't make you satisfied, please consider opening a ticket or leave a comment here below.
 
 
- [Github](https://github.com/MCTyler/ObsidianBreaker)
-[Donate](https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fobsidianbreaker%2F&cn=Add+special+instructions+to+the+addon+author%28s%29&business=oggehej%40hotmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fobsidianbreaker%2F&lc=US&item_name=ObsidianBreaker+%28from+Bukkit.org%29&cmd=_donations&rm=1&no_shipping=1&currency_code=USD)
+ ![](https://i.imgur.com/MyyyPYI.png)[Github](https://github.com/MCTyler/ObsidianBreaker)
+![](https://i.imgur.com/Uflh7pI.jpg)[Donate](https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fobsidianbreaker%2F&cn=Add+special+instructions+to+the+addon+author%28s%29&business=oggehej%40hotmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fobsidianbreaker%2F&lc=US&item_name=ObsidianBreaker+%28from+Bukkit.org%29&cmd=_donations&rm=1&no_shipping=1&currency_code=USD)
