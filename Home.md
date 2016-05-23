@@ -1,5 +1,5 @@
 # Welcome to the ObsidianBreaker wiki
-# A Plugin Created by oggehej (Updated to 1.9.4 by McTyler)!
+##  A Plugin Created by oggehej (Updated to 1.9.4 by McTyler)!
 
 ![](http://dev.bukkit.org/media/images/83/926/2015-06-12_21.32.36.png)
 
