@@ -1,1 +1,1 @@
-### Please Vist My Website, http://eodcraft.com for any comments or suggestions!
+### Please Vist My Website, http://eodcraft.com for any comments or suggestions! Feel free to file any issues here, This is not maintained by the original Author, Visit his page on Bukkit Dev. Thanks for stopping by!
