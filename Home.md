@@ -1,7 +1,7 @@
 # Welcome to the ObsidianBreaker wiki
 ##  A Plugin Created by [oggehej](http://dev.bukkit.org/bukkit-plugins/obsidianbreaker/) (Updated to 1.9.4 by McTyler)!
 
-![](http://dev.bukkit.org/media/images/83/926/2015-06-12_21.32.36.png)
+![ObsidianBreak 1.9.4 Only](https://github.com/MCTyler/ObsidianBreaker/blob/master/Obsidianbreak.png?raw=true)
 
 
 What is this?
