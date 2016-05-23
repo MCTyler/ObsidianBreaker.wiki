@@ -34,7 +34,7 @@ ExplosionSources	Specify how much damage a specific explosion source should make
 
 Anything else
 
-If there's anything wrong, anything missing or another thing that didn't make you satisfied, please consider opening a ticket or leave a comment here below.
+If there's anything wrong, anything missing or another thing that didn't make you satisfied, please consider opening a ticket or leave a comment here below. Here is the [Jar File](https://www.dropbox.com/s/bve2dfzdee18c31/ObsidBreak.jar?dl=0) for only 1.9.4 MineCraft Version
 
 
  ![](https://i.imgur.com/MyyyPYI.png)[Github](https://github.com/MCTyler/ObsidianBreaker)
