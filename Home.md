@@ -1,4 +1,5 @@
-# Welcome to the ObsidianBreaker wiki, ***A Plugin Created by oggehej***!
+# Welcome to the ObsidianBreaker wiki
+# A Plugin Created by oggehej!
 
 ![](http://dev.bukkit.org/media/images/83/926/2015-06-12_21.32.36.png)
 
